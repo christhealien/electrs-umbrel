@@ -2,7 +2,7 @@ manifestVersion: 1.1
 id: blake2b-electrs
 category: bitcoin
 name: Electrs (blake2b)
-version: "1.1.0"
+version: "1.1.1"
 tagline: Your own Electrum server, in the blake2b look
 icon: https://raw.githubusercontent.com/christhealien/electrs-umbrel/master/blake2b-electrs/icon.svg
 description: >
@@ -30,8 +30,8 @@ gallery: []
 path: ""
 defaultPassword: ""
 releaseNotes: >
-  Own Electrs server build that advertises the BLAKE2b service flag, so it keeps following the chain on
-  Bitcoin Knots 29.4.3 and newer. Also fixes the connection page, removes the Umbrel help link and the purple QR mark.
+  The Electrum port moves from 50004 to 30004, because Umbrel could take 50004 for its own connections and stop
+  Electrs from starting. Point any wallet that used port 50004 at 30004.
 submitter: christhealien
 backupIgnore:
   - data/electrs/db/bitcoin
